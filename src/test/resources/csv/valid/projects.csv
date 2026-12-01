@@ -1,0 +1,3 @@
+id;name;client;startDate;plannedEndDate;budget;plannedEffortHours;manualRiskRating
+P001;Kundenportal Relaunch;Fiktiv AG;2026-01-05;2026-06-26;250000;2400;LOW
+P002;ERP-Migration;Beispiel GmbH;2026-01-05;2026-09-25;600000;5200;

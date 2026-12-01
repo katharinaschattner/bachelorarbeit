@@ -1,0 +1,174 @@
+/* Eigene Stile des Frühwarnsystems (ergänzen das Lumo-Theme). Warnstufen werden immer auch mit Text
+   angezeigt, die Farbe ist nur eine zusätzliche Hilfe (Barrierefreiheit). */
+
+.level-chip {
+    display: inline-block;
+    padding: 0.15em 0.6em;
+    border-radius: 1em;
+    font-size: var(--lumo-font-size-s);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.level-green {
+    background-color: #c8e6c9;
+    color: #1b5e20;
+}
+
+.level-yellow {
+    background-color: #ffe082;
+    color: #5d4300;
+}
+
+.level-red {
+    background-color: #c62828;
+    color: #ffffff;
+}
+
+.level-none {
+    background-color: var(--lumo-contrast-10pct);
+    color: var(--lumo-body-text-color);
+}
+
+.kpi {
+    padding: var(--lumo-space-s) var(--lumo-space-m);
+    border-radius: var(--lumo-border-radius-m);
+    background-color: var(--lumo-contrast-5pct);
+}
+
+.kpi-value {
+    font-size: var(--lumo-font-size-xl);
+    font-weight: 600;
+}
+
+.hint-icon {
+    color: var(--lumo-warning-text-color, #8a6d00);
+    width: var(--lumo-icon-size-s);
+    height: var(--lumo-icon-size-s);
+}
+
+.hint-icon-error {
+    color: var(--lumo-error-text-color, #c62828);
+}
+
+.role-overloaded {
+    font-weight: 600;
+    color: #c62828;
+}
+
+vaadin-grid::part(overloaded) {
+    background-color: #ffebee;
+}
+
+.notice {
+    display: block;
+    padding: var(--lumo-space-xs) var(--lumo-space-s);
+    border-left: 4px solid var(--lumo-warning-color, #b28704);
+    background-color: var(--lumo-contrast-5pct);
+}
+
+.notice.hint-icon-error {
+    border-left-color: #c62828;
+}
+
+.register-deviation {
+    border: 2px solid #c62828;
+}
+
+/* KI-Kennzeichnung (TA-04): Symbol immer zusammen mit Text oder Tooltip */
+.ai-icon {
+    width: var(--lumo-icon-size-s);
+    height: var(--lumo-icon-size-s);
+    color: #5e35b1;
+    flex: none;
+}
+
+.ai-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    padding: 0.1em 0.5em;
+    border-radius: 1em;
+    background-color: #ede7f6;
+    color: #4527a0;
+    font-size: var(--lumo-font-size-s);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.ai-header {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25em;
+}
+
+.ai-header .ai-icon {
+    width: var(--lumo-icon-size-xs, 0.9em);
+    height: var(--lumo-icon-size-xs, 0.9em);
+}
+
+.ai-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--lumo-space-s);
+    width: 100%;
+    box-sizing: border-box;
+    padding: var(--lumo-space-m);
+    border: 1px solid #b39ddb;
+    border-left: 6px solid #5e35b1;
+    border-radius: var(--lumo-border-radius-m);
+    background-color: #f7f4fc;
+}
+
+.ai-card p {
+    margin: 0;
+}
+
+.ai-card-title {
+    font-size: var(--lumo-font-size-m);
+}
+
+.ai-card-level {
+    font-size: var(--lumo-font-size-l);
+    padding: 0.3em 0.8em;
+    white-space: normal;
+}
+
+.ai-heading h2 {
+    margin: 0;
+}
+
+.ai-heading .ai-icon {
+    width: var(--lumo-icon-size-m);
+    height: var(--lumo-icon-size-m);
+}
+
+.secondary-text {
+    color: var(--lumo-secondary-text-color);
+    font-size: var(--lumo-font-size-s);
+}
+
+/* Maßnahmenvorschläge (FA-16): Status immer als Text, Farbe nur zusätzlich */
+.measure-panel {
+    width: 100%;
+}
+
+.measure-panel h3 {
+    margin-bottom: 0;
+}
+
+.measure-adopted {
+    color: #1b5e20;
+    font-weight: 600;
+}
+
+.measure-dismissed {
+    color: var(--lumo-secondary-text-color);
+}
+
+.measure-source {
+    color: var(--lumo-secondary-text-color);
+    font-size: var(--lumo-font-size-xs);
+    margin-top: var(--lumo-space-xs);
+}

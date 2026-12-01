@@ -1,0 +1,7 @@
+projectId;week;plannedProgress;actualProgress;actualCost;openDefects;newDefects;closedDefects;changeRequests;demandDevelopment;demandTest;demandArchitecture;demandOperations
+P001;1;0.05;0.05;12000;2;2;0;0;120;40;0;0
+P001;2;0.10;0.09;24500;3;2;1;1;120;40;0;0
+P001;3;0.15;;37000;4;2;1;0;120;40;0;0
+P001;4;0.20;0.18;49000;4;1;1;0;120;40;0;0
+P002;1;0.03;0.03;20000;1;1;0;0;200;0;40;20
+P002;3;0.09;0.08;61000;3;2;1;2;200;0;40;20

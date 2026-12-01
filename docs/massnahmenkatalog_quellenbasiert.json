@@ -1,0 +1,162 @@
+[
+  {
+    "id": "M01",
+    "indikator": "SPI",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Fast Tracking: Arbeitspakete auf dem kritischen Pfad teilweise parallel bearbeiten (erhöhtes Nacharbeitsrisiko beachten).",
+    "quelle": "PMI (2025, S. 196 f.)"
+  },
+  {
+    "id": "M02",
+    "indikator": "SPI",
+    "strategie": "mindern",
+    "mindeststufe": "ROT",
+    "text": "Crashing: zusätzliche Ressourcen oder genehmigte Überstunden für Aktivitäten auf dem kritischen Pfad einsetzen.",
+    "quelle": "PMI (2025, S. 196 f.)"
+  },
+  {
+    "id": "M03",
+    "indikator": "SPI",
+    "strategie": "vermeiden",
+    "mindeststufe": "ROT",
+    "text": "Termin oder Umfang mit dem Auftraggeber neu vereinbaren (Zeitplan verlängern oder Umfang reduzieren).",
+    "quelle": "PMI (2025, S. 204)"
+  },
+  {
+    "id": "M04",
+    "indikator": "SPI_TREND",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Releaseplanung anpassen: festlegen, welcher Umfang bis zum nächsten Release realistisch ist, und Nachrangiges in spätere Releases verschieben.",
+    "quelle": "PMI (2025, S. 146)"
+  },
+  {
+    "id": "M05",
+    "indikator": "CPI",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Erforderliche Kosteneffizienz für die Restarbeit berechnen (TCPI) und prüfen, ob sie realistisch erreichbar ist.",
+    "quelle": "PMI (2025, S. 206)"
+  },
+  {
+    "id": "M06",
+    "indikator": "CPI",
+    "strategie": "eskalieren",
+    "mindeststufe": "ROT",
+    "text": "Kostenabweichung an Lenkungsausschuss bzw. Portfolioebene eskalieren, wenn Gegenmaßnahmen die Befugnis der Projektleitung übersteigen.",
+    "quelle": "PMI (2025, S. 203 f.)"
+  },
+  {
+    "id": "M07",
+    "indikator": "CPI",
+    "strategie": "akzeptieren",
+    "mindeststufe": "GELB",
+    "text": "Abweichung bewusst akzeptieren und über die Kontingenzreserve abdecken; regelmäßig überprüfen.",
+    "quelle": "PMI (2025, S. 204)"
+  },
+  {
+    "id": "M08",
+    "indikator": "BURN",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Kostenprognose bis Projektende (EAC) aktualisieren und an die Stakeholder kommunizieren.",
+    "quelle": "PMI (2025, S. 119, 209)"
+  },
+  {
+    "id": "M09",
+    "indikator": "BURN",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Reserveanalyse: prüfen, ob die verbleibende Budgetreserve für das restliche Risiko ausreicht, und bei Bedarf zusätzliche Reserve beantragen.",
+    "quelle": "PMI (2025, S. 192)"
+  },
+  {
+    "id": "M10",
+    "indikator": "BURN",
+    "strategie": "übertragen",
+    "mindeststufe": "ROT",
+    "text": "Teilleistungen mit Festpreis, Gewährleistung oder Garantie an Lieferanten vergeben, um das Kostenrisiko vertraglich zu übertragen.",
+    "quelle": "PMI (2025, S. 204)"
+  },
+  {
+    "id": "M11",
+    "indikator": "DEFECT_BACKLOG",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Mehr testen und Inspektionen bzw. Peer Reviews durchführen, um offene Fehler gezielt abzubauen.",
+    "quelle": "PMI (2025, S. 174, 204 f.)"
+  },
+  {
+    "id": "M12",
+    "indikator": "DEFECT_BACKLOG",
+    "strategie": "mindern",
+    "mindeststufe": "ROT",
+    "text": "Ursachenanalyse (Root Cause Analysis) der Fehlerhäufung durchführen und Fehlerbehebung vor neuen Funktionen priorisieren.",
+    "quelle": "PMI (2025, S. 196)"
+  },
+  {
+    "id": "M13",
+    "indikator": "DEFECT_NET",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Weniger komplexe Prozesse wählen und Qualitätsprüfungen früher einplanen.",
+    "quelle": "PMI (2025, S. 204)"
+  },
+  {
+    "id": "M14",
+    "indikator": "DEFECT_NET",
+    "strategie": "vermeiden",
+    "mindeststufe": "ROT",
+    "text": "Entwicklung neuer Funktionen vorübergehend stoppen, bis weniger Fehler neu entstehen als behoben werden (Projektstrategie ändern, Umfang reduzieren).",
+    "quelle": "PMI (2025, S. 204)"
+  },
+  {
+    "id": "M15",
+    "indikator": "SCOPE_CHANGE",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Änderungswünsche über einen formalen Änderungsprozess bzw. ein Change Control Board bewerten, genehmigen oder zurückstellen.",
+    "quelle": "PMI (2025, S. 28–30)"
+  },
+  {
+    "id": "M16",
+    "indikator": "SCOPE_CHANGE",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Änderungswünsche ins Backlog aufnehmen und priorisieren; nachrangige Änderungen zurückstellen statt sofort umzusetzen.",
+    "quelle": "PMI (2025, S. 30)"
+  },
+  {
+    "id": "M17",
+    "indikator": "SCOPE_CHANGE",
+    "strategie": "vermeiden",
+    "mindeststufe": "ROT",
+    "text": "Anforderungen mit dem Auftraggeber klären und den Umfang neu abgrenzen.",
+    "quelle": "PMI (2025, S. 204)"
+  },
+  {
+    "id": "M18",
+    "indikator": "ROLE_LOAD",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Ressourcenabgleich (Leveling, Smoothing): Aktivitäten so verschieben, dass der Bedarf der Rolle ihre Verfügbarkeit nicht übersteigt.",
+    "quelle": "PMI (2025, S. 193 f.)"
+  },
+  {
+    "id": "M19",
+    "indikator": "ROLE_LOAD",
+    "strategie": "mindern",
+    "mindeststufe": "GELB",
+    "text": "Alternative Ressourcen einsetzen (andere Personen mit passenden Kompetenzen oder extern) und die Zuteilung mit Linienmanagement bzw. anderen Projekten verhandeln.",
+    "quelle": "PMI (2025, S. 83, 183)"
+  },
+  {
+    "id": "M20",
+    "indikator": "ROLE_LOAD",
+    "strategie": "eskalieren",
+    "mindeststufe": "ROT",
+    "text": "Engpass auf Portfolioebene eskalieren und Prioritäten zwischen den betroffenen Projekten festlegen.",
+    "quelle": "PMI (2025, S. 203 f.)"
+  }
+]
